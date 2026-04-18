@@ -1,0 +1,8 @@
+Words = [
+    "I love the book"
+    "This is a great book"
+    "The fit is great"
+    "I love the shoes"
+]
+
+Unique Words = "I love the book this is a great fit shoes"

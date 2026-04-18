@@ -1,0 +1,8 @@
+Words [   
+    "This is the first document"
+    "This is the second document"
+    "And the third one"
+    "Is this the first document"
+]
+
+Count Unique = "This is the first document second And third one"
